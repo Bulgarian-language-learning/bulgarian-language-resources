@@ -50,13 +50,15 @@
 - [Books](https://www.bdz.bg/bg/c/knigi)
 - [Storytel](https://www.storytel.com/bg/bg/) - Bulgarian audio books (some e-reader books too)
 # Video resources / Audio / Listening
+- [Storytel](https://www.storytel.com/bg/bg/) - Bulgarian audio books
+- [Elemental TV](https://www.elemental.tv/)
 - [Radio Fresh](http://radiofresh.bg/) - Get into the vibe before learning. Or just chill after :)
 - [Binar](https://binar.bg/) - National Radio programmes and podcasts
 - [Radio NRJ](https://www.radioenergy.bg/)
 - [Radio 1 Rock](https://www.radio1rock.bg/)
 - [BNT News](https://bntnews.bg/) - News with text and robot text-to-speech
 - [Nova news](https://www.youtube.com/@novanews2851) - news broadcasts
-- [Elemental TV](https://www.elemental.tv/)
+- [BG Music Playlist](https://open.spotify.com/playlist/24l9KQMi5NdZLkodEZMJuq)
 - [BulgarianPod101](https://www.youtube.com/@BulgarianPod101)
 - [NoBlink movies](https://youtube.com/playlist?list=PLFAphr0cjsWYGCZzbCd5gcTBbtBrH2Yk4) - Short movies with subtitles
 - [Monoglossia](https://www.youtube.com/@Monoglossia)
@@ -64,7 +66,6 @@
 - [ItsyBitsy Bg](https://www.youtube.com/channel/UCOrWIp_W-iaiyhoNce1tf4w) - short videos for young children learning bulgarian
 - ["Аз уча български" series](https://www.youtube.com/playlist?list=PLnEXbUSPy8Rslhj5xJeTb3mT9pqpLOl5N) - Sample conversations in Bulgarian
 - [Goethe Institute language resources](https://www.goethe-verlag.com/book2/EN/) - Vocabulary audio books
-- [Storytel](https://www.storytel.com/bg/bg/) - Bulgarian audio books
 - [Bulgarian language for foreigners (A1)](https://www.youtube.com/playlist?list=PLQ3iCvL8uyKSu0P6WB6fdvMzsm22BB6FM)
 - [Приказки за деца](https://open.spotify.com/show/1o2riigiuhcISFq9rp1ajo) - Fairytales for children (we're all children deep inside)
 - [SBS Bulgarian](https://open.spotify.com/show/6YgJOdBkxhjtA39eAPXc3B?si=5dc1b206f8a4488d) - just some podcast
