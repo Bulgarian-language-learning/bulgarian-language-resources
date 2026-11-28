@@ -47,7 +47,7 @@
 ## Books
 - [Chitanka](https://chitanka.info/) - Lots of free books to read
 - [Books](https://www.bdz.bg/bg/c/knigi)
-- [Storytel](https://www.storytel.com/bg/bg/) - Bulgarian audio books
+- [Storytel](https://www.storytel.com/bg/bg/) - Bulgarian audio books (some e-reader books too)
 # Video resources / Audio / Listening
 - [Radio Fresh](http://radiofresh.bg/) - Get into the vibe before learning. Or just chill after :)
 - [Binar](https://binar.bg/) - National Radio programmes and podcasts
@@ -55,7 +55,6 @@
 - [Radio 1 Rock](https://www.radio1rock.bg/)
 - [BNT News](https://bntnews.bg/) - News with text and robot text-to-speech
 - [Nova news](https://www.youtube.com/@novanews2851) - news broadcasts
-- [EON TV](https://bg.eon.tv/)
 - [Elemental TV](https://www.elemental.tv/)
 - [Bulgarian Language Academy](https://www.youtube.com/@bulgarianlanguageacademy2587)
 - [BulgarianPod101](https://www.youtube.com/@BulgarianPod101)
