@@ -41,6 +41,7 @@
 - [Quizlet Weather](https://quizlet.com/be/668464510/%D0%92%D1%80%D0%B5%D0%BC%D0%B5-bg-en-flash-cards/)
 - [Word finder](http://bg.words-finder.com/index.php) - Search for words beginning or ending with different morphemes. [EXAMPLE](http://bg.words-finder.com/index.php?end=%D0%BA%D0%B0%D0%B7%D0%B2%D0%B0%D0%BC).
 - [kak se pishe?](https://kaksepishe.com/) - How to write correctly. Useful for bulgarians too :)
+- [Bulgish](https://it4music.com/projects/bulgish/) - app with 2,500 everyday words from zero to A2, with stress and audio, writing from memory and 6,000 grammar exercises. Any new word can be added as a flashcard. Subscription, 7 days free for new subscribers.
 
 ---
 
