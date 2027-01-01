@@ -9,6 +9,8 @@
 - [How to write letters 2](https://www.youtube.com/watch?v=FHuJLVrxqQI&list=PLXMQ7tD9OnUx7EO2zOoU0hWQhRYWiY2Tq) - One more tutorial
 - [101 Languages](https://www.101languages.net/bulgarian/)
 - [Bulgaro](https://www.bulgaro.io/) - the free version gives access to all grammar lessons and to some of the vocabulary practices when logged out. Subscribing might also be a good deal to get Duolingo like lessons.
+- [Anki](https://apps.ankiweb.net/) - Anki is a very good app for flashcards. You build custom decks with words, sentences and grammar patterns that you want to remember and test yourself for exactly the areas you are weak. It has the best algorithm to make you remember as much as possible with as little reviews as possible. It is more work than using apps with ready flashcards but is worth it.
+- [Bulgish](https://it4music.com/projects/bulgish/) - app with 2,500 everyday words from zero to A2 and 6,000 grammar exercises. Can add custom flashcards. Subscription, 7 days free for new subscribers.
 - [Ucha.se](https://ucha.se/videos/balgarski-ezik/) - School Lessons In Bulgarian for Bulgarian school pupils
 - [UNHCR books specifically for refugees](https://www.unhcr.org/bg/%d1%83%d1%87%d0%b5%d0%b1%d0%bd%d0%b8-%d0%bf%d0%be%d0%bc%d0%b0%d0%b3%d0%b0%d0%bb%d0%b0)
 - [Intensive Bulgarian vol. 1](https://www.amazon.com/Intensive-Bulgarian-Vol-Textbook-Reference/dp/0299167445) - Exhaustive grammar book for advanced learners
@@ -39,9 +41,9 @@
 - [Family relatives](https://raw.githubusercontent.com/mystiquewolf/bulgarian-language-resources/main/static/images/family-relatives.png)
 - [Quizlet Animals](https://quizlet.com/be/668055760/%D0%96%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D0%B8-bg-en-flash-cards/)
 - [Quizlet Weather](https://quizlet.com/be/668464510/%D0%92%D1%80%D0%B5%D0%BC%D0%B5-bg-en-flash-cards/)
+- [Bulgish](https://it4music.com/projects/bulgish/) - app with 2,500 everyday words from zero to A2 and 6,000 grammar exercises. Can add custom flashcards. Subscription, 7 days free for new subscribers.
 - [Word finder](http://bg.words-finder.com/index.php) - Search for words beginning or ending with different morphemes. [EXAMPLE](http://bg.words-finder.com/index.php?end=%D0%BA%D0%B0%D0%B7%D0%B2%D0%B0%D0%BC).
 - [kak se pishe?](https://kaksepishe.com/) - How to write correctly. Useful for bulgarians too :)
-- [Bulgish](https://it4music.com/projects/bulgish/) - app with 2,500 everyday words from zero to A2, with stress and audio, writing from memory and 6,000 grammar exercises. Any new word can be added as a flashcard. Subscription, 7 days free for new subscribers.
 
 ---
 
