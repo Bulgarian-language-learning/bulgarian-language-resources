@@ -10,6 +10,7 @@
 - [101 Languages](https://www.101languages.net/bulgarian/)
 - [Bulgaro](https://www.bulgaro.io/) - the free version gives access to all grammar lessons and to some of the vocabulary practices when logged out. Subscribing might also be a good deal to get Duolingo like lessons.
 - [Anki](https://apps.ankiweb.net/) - Anki is a very good app for flashcards. You build custom decks with words, sentences and grammar patterns that you want to remember and test yourself for exactly the areas you are weak. It has the best algorithm to make you remember as much as possible with as little reviews as possible. It is more work than using apps with ready flashcards but is worth it.
+- [](https://www.funeasylearn.com/learn-bulgarian) - Ready made flashcards and vocabulary exercises. If you use ready-made flashcard apps, it is still good to pair with yours custom-made Anki grammar cloze cards.
 - [Bulgish](https://it4music.com/projects/bulgish/) - app with 2,500 everyday words from zero to A2 and 6,000 grammar exercises. Can add custom flashcards. Subscription, 7 days free for new subscribers.
 - [Ucha.se](https://ucha.se/videos/balgarski-ezik/) - School Lessons In Bulgarian for Bulgarian school pupils
 - [UNHCR books specifically for refugees](https://www.unhcr.org/bg/%d1%83%d1%87%d0%b5%d0%b1%d0%bd%d0%b8-%d0%bf%d0%be%d0%bc%d0%b0%d0%b3%d0%b0%d0%bb%d0%b0)
